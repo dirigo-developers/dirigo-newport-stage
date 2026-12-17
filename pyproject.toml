@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "dirigo_newport_stage"
-version = "0.0.1"
+version = "0.1.0"
 description = "Plugin to use Newport stages and motion controllers in Dirigo."
 authors = [
     {name = "T. D. Weber", email = "tweber@mit.edu"}
