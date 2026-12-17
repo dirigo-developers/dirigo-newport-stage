@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dirigo_newport_stage"
+version = "0.0.1"
+description = "Plugin to use Newport stages and motion controllers in Dirigo."
+authors = [
+    {name = "T. D. Weber", email = "tweber@mit.edu"}
+]
+license = "MIT"
+license-files = ["LICENSE"]
+readme = "README.md"
+dependencies = ["pyserial"]
+urls = {"Homepage" = "https://github.com/dirigo-developers/dirigo-newport-stage"}
+
+# deprecated
+[project.entry-points."dirigo_scanners"]
+scm100 = "dirigo_newport_stage.smc100:SMC100"
+
+# add new entry point format
