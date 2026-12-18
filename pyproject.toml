@@ -17,6 +17,6 @@ urls = {"Homepage" = "https://github.com/dirigo-developers/dirigo-newport-stage"
 
 # deprecated
 [project.entry-points."dirigo_scanners"]
-scm100 = "dirigo_newport_stage.smc100:SMC100"
+smc100 = "dirigo_newport_stage.smc100:SMC100ObjectiveZActuator"
 
 # add new entry point format
