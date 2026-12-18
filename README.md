@@ -1,4 +1,7 @@
 # dirigo-newport-stage
+
+[![PyPI version](https://img.shields.io/pypi/v/dirigo-newport-stage)](https://pypi.org/project/dirigo-newport-stage/)
+
 Plugin to use Newport stages and motion controllers in Dirigo.
 
 
